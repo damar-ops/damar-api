@@ -8,9 +8,9 @@ global.ButtonV2 = ButtonV2;
 global.Carousel = Carousel;
 global.AIRich = AIRich;
 
-global.pairingNumber = 212680697262;
+global.pairingNumber = 212722456985;
 global.owner = [
-  ['212603415919', 'DAMAR-MD', true],
+  ['212699285472', 'DAMAR-MD', true],
   ['', 'Owner 2', true],
 ];
 
