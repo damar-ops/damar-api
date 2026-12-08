@@ -12,7 +12,7 @@ var geminiSessions = Object.create(null);
 var userLocks = Object.create(null);
 
 var OWNER_NUMBERS = [
-  '212608667907',
+  '212720307051',
   '212603415919',
   '212699285472',
   '212716761503',
